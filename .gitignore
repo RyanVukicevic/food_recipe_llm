@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local/generated model and retrieval artifacts
+faiss_index/
+*.faiss
+*.pkl
+
+# Local notes and logs
+logfile.txt
+guideline.txt
+
+# Environment and editor files
+.env
+.vscode/
+.idea/
+.DS_Store

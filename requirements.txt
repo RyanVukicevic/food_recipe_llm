@@ -1,0 +1,14 @@
+
+fastapi
+uvicorn
+torch
+transformers
+accelerate
+sentence-transformers
+faiss-cpu
+langchain
+langchain-community
+langchain-huggingface
+pandas
+numpy
+
