@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Recipe RAG â€” retrieve, compose, generate</title>
+  <desc id="desc">Recipe assistant portfolio project using a 100,000 recipe subset, top-three semantic retrieval, Phi-3 Mini, and FastAPI.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c1829"/><stop offset="1" stop-color="#173c42"/></linearGradient></defs>
+  <rect width="1200" height="330" rx="20" fill="url(#bg)"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="48" y="49" fill="#5eead4" font-size="15" font-weight="700" letter-spacing="3">APPLIED AI / NATURAL LANGUAGE PROCESSING</text>
+    <text x="44" y="120" fill="#f8fafc" font-size="57" font-weight="700">Recipe RAG</text>
+    <text x="48" y="162" fill="#cbd5e1" font-size="23">Semantic search meets recipe generation.</text>
+    <text x="48" y="198" fill="#94a3b8" font-size="17">Python Â· Hugging Face Â· LangChain Â· FAISS Â· FastAPI</text>
+    <rect x="48" y="238" width="232" height="49" rx="10" fill="#20394b"/>
+    <rect x="296" y="238" width="232" height="49" rx="10" fill="#20394b"/>
+    <rect x="544" y="238" width="232" height="49" rx="10" fill="#20394b"/>
+    <text x="68" y="269" fill="#e2e8f0" font-size="17">100K recipe subset</text>
+    <text x="316" y="269" fill="#e2e8f0" font-size="17">Top-3 retrieval</text>
+    <text x="564" y="269" fill="#e2e8f0" font-size="17">Phi-3 Mini + API</text>
+    <g transform="translate(875 76)">
+      <rect x="18" y="0" width="218" height="153" rx="14" fill="#264e55" stroke="#417078"/>
+      <rect x="9" y="12" width="218" height="153" rx="14" fill="#1c3c47" stroke="#417078"/>
+      <rect y="24" width="218" height="153" rx="14" fill="#112b38" stroke="#5eead4"/>
+      <text x="22" y="63" fill="#5eead4" font-size="15" font-weight="700">RETRIEVE â†’ GENERATE</text>
+      <path d="M24 89h164 M24 110h130 M24 131h149" stroke="#7c9da9" stroke-width="7" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

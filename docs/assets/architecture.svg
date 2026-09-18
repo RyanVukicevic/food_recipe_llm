@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Recipe RAG inference architecture</title>
+  <desc id="desc">A question is embedded with MiniLM and searches FAISS for three recipes. Their text is limited to 2,000 characters and combined with the original question in a prompt. Phi-3 Mini generates the plain-text API response.</desc>
+  <defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#5eead4" stroke-width="1.5"/></marker></defs>
+  <rect width="1200" height="400" rx="18" fill="#0f1c2e"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="38" y="44" fill="#f1f5f9" font-size="24" font-weight="700">Inside a recipe request</text>
+    <text x="38" y="73" fill="#94a3b8" font-size="16">Semantic retrieval → bounded context → local generation</text>
+    <g fill="#192e43" stroke="#36536d">
+      <rect x="38" y="105" width="246" height="94" rx="12"/><rect x="477" y="105" width="246" height="94" rx="12"/><rect x="916" y="105" width="246" height="94" rx="12"/>
+      <rect x="916" y="266" width="246" height="94" rx="12"/><rect x="477" y="266" width="246" height="94" rx="12"/><rect x="38" y="266" width="246" height="94" rx="12"/>
+    </g>
+    <g fill="#f8fafc" font-size="21" font-weight="600" text-anchor="middle">
+      <text x="161" y="143">01 / Question</text><text x="600" y="143">02 / Embed</text><text x="1039" y="143">03 / Retrieve</text>
+      <text x="1039" y="304">04 / Prompt</text><text x="600" y="304">05 / Generate</text><text x="161" y="304">06 / Answer</text>
+    </g>
+    <g fill="#b8c8da" font-size="16" text-anchor="middle">
+      <text x="161" y="174">POST /ask</text><text x="600" y="174">all-MiniLM-L6-v2</text><text x="1039" y="174">FAISS · top 3 recipes</text>
+      <text x="1039" y="335">Question + recipe context</text><text x="600" y="335">Phi-3 Mini · 512 new tokens</text><text x="161" y="335">Plain-text recipe response</text>
+    </g>
+    <g stroke="#5eead4" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M284 152H463"/><path d="M723 152H902"/><path d="M1039 199V254"/><path d="M916 313H737"/><path d="M477 313H298"/>
+      <path d="M161 199V230H878V285H902" stroke-dasharray="6 5"/>
+    </g>
+    <text x="490" y="222" fill="#94a3b8" font-size="14">Original question</text>
+    <text x="1055" y="238" fill="#94a3b8" font-size="13">2,000 chars</text>
+  </g>
+</svg>

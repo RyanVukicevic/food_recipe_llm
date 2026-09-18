@@ -1,4 +1,6 @@
-﻿<div align="center">
+![Recipe RAG: semantic search meets recipe generation](docs/assets/banner.svg)
+
+<div align="center">
 
 # Recipe Retrieval-Augmented Generation
 
@@ -15,6 +17,13 @@ A Python recipe assistant combining semantic search, a local language model, and
 </div>
 
 ---
+
+## Explore in a minute
+
+| See it in action | Follow the engineering | Inspect the implementation |
+| :--- | :--- | :--- |
+| [Original output gallery](#sample-outputs) | [Architecture](#how-it-works) | [API entry point](app/main.py) |
+| [15-slide presentation](docs/presentation.pdf) | [Decisions and tradeoffs](docs/engineering.md) | [Retrieval and generation chain](app/rag.py) |
 
 ## Project at a glance
 
@@ -42,17 +51,7 @@ The original data preparation combined recipe titles, ingredients, and direction
 
 ## How it works
 
-```mermaid
-flowchart LR
-    Q[Recipe question] --> E[MiniLM query embedding]
-    E --> F[(FAISS recipe index)]
-    F --> R[Top 3 recipes]
-    R --> C[Context: first 2,000 characters]
-    C --> P[Recipe prompt]
-    Q --> P
-    P --> L[Phi-3 Mini]
-    L --> A[Plain-text API response]
-```
+![Architecture: question to MiniLM embedding, FAISS retrieval, recipe prompt, Phi-3 generation, and API response](docs/assets/architecture.svg)
 
 The service loads the model and existing index at startup. Each request retrieves three documents, joins their text, limits the context to 2,000 characters, and invokes the generation chain. Current settings use a 512-token output budget, sampling enabled, and a temperature of 0.2.
 
