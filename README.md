@@ -63,7 +63,7 @@ These are **original slides from the project presentation**, not newly generated
 
 The slide shows recipe titles, ingredient lists, and numbered directions across several taco variants.
 
-![Original presentation slide showing sample outputs for Tacos Recipe](docs/assets/slide-13.png)
+![Original presentation slide showing sample outputs for Tacos Recipe](docs/assets/slide-13-beige.png)
 
 <details>
 <summary><strong>See the spaghetti and ice cream examples</strong></summary>
@@ -72,13 +72,13 @@ The slide shows recipe titles, ingredient lists, and numbered directions across 
 
 The slide includes multiple recipe variants and an incomplete final recipe, illustrating the need to control output length and response structure.
 
-![Original presentation slide showing sample outputs for Spaghetti Recipe](docs/assets/slide-12.png)
+![Original presentation slide showing sample outputs for Spaghetti Recipe](docs/assets/slide-12-beige.png)
 
 ### “Ice Cream Recipe”
 
 The slide includes formatted recipe text alongside raw recipe fields, providing an example for discussing output consistency.
 
-![Original presentation slide showing sample outputs for Ice Cream Recipe](docs/assets/slide-14.png)
+![Original presentation slide showing sample outputs for Ice Cream Recipe](docs/assets/slide-14-beige.png)
 
 </details>
 
